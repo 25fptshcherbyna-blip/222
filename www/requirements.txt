@@ -1,0 +1,14 @@
+fastapi==0.110.1
+uvicorn==0.25.0
+motor==3.3.1
+python-dotenv==1.2.1
+httpx==0.28.1
+numpy==2.4.2
+pandas==3.0.1
+yfinance==1.2.0
+feedparser==6.0.12
+scikit-learn==1.8.0
+scipy==1.17.1
+pydantic==2.12.5
+starlette==0.37.2
+python-telegram-bot==21.0.1
